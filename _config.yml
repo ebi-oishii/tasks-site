@@ -1,0 +1,7 @@
+title: tasks.
+description: tasks. の公式サポート・法務情報
+lang: ja-JP
+timezone: Asia/Tokyo
+permalink: pretty
+exclude:
+  - README.md
