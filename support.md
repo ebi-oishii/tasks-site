@@ -9,7 +9,7 @@ permalink: /support/
 
 「tasks.」に関するお問い合わせ、不具合のご報告は以下へご連絡ください。
 
-- メール: [ebi.apps.support@gmail.com](mailto:ebi.apps.support@gmail.com)
+- メール: [ebi.apps.support@gmail.com](mailto:ebi.apps.support@gmail.com?subject=%E3%80%90tasks.%E3%80%91)
 
 端末・OS のバージョン、アプリのバージョン、発生した画面、操作、発生日時を添えると確認がスムーズです。パスワードその他の秘密情報は送らないでください。
 
